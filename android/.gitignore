@@ -1,0 +1,69 @@
+# Flutter/Dart ================================================
+
+# Файлы сборки
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+flutter_*.log
+flutter_build_*.log
+
+# Файлы IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Android (Flutter)
+android/.gradle/
+android/local.properties
+android/gradlew.bat
+android/key.properties
+android/*.keystore
+android/*.jks
+
+# iOS (Flutter)
+ios/.generated/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Симлинки и кэш pub
+.dart_tool/package_config.json
+.dart_tool/build/
+.dart_tool/flutter_build/
+
+# Файлы, которые часто случайно коммитят
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+*.env
+.env.*
+secrets.json
+supabase/.env
+firebase.json
+google-services.json          # ← иногда специально не коммитят
+GoogleService-Info.plist      # ← иногда специально не коммитят
+
+# Тестовые артефакты
+coverage/
+test/.test_coverage
+test-results/
+junit.xml
+*.lcov
+
+# Дополнительно (часто

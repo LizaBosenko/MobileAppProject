@@ -1,0 +1,96 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:6470233145944523021",
+      "lastPropertyId": "8:8457100837658195825",
+      "name": "TodoEntity",
+      "properties": [
+        {
+          "id": "1:4712463617422196688",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5411489241305733130",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "3:1612739593886700165",
+          "name": "description",
+          "type": 9
+        },
+        {
+          "id": "4:8698786163114470438",
+          "name": "dueDate",
+          "type": 10
+        },
+        {
+          "id": "5:3687367850638105377",
+          "name": "completed",
+          "type": 1
+        },
+        {
+          "id": "6:6941262336174479397",
+          "name": "attachmentPath",
+          "type": 9
+        },
+        {
+          "id": "7:5691478849522144837",
+          "name": "latitude",
+          "type": 8
+        },
+        {
+          "id": "8:8457100837658195825",
+          "name": "longitude",
+          "type": 8
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:4189916059575096918",
+      "lastPropertyId": "4:6925963719009153310",
+      "name": "CurrencyRateEntity",
+      "properties": [
+        {
+          "id": "1:7373748632270334908",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:8605295172606643479",
+          "name": "base",
+          "type": 9
+        },
+        {
+          "id": "3:3002413681917798825",
+          "name": "ratesJson",
+          "type": 9
+        },
+        {
+          "id": "4:6925963719009153310",
+          "name": "updatedAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "2:4189916059575096918",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
